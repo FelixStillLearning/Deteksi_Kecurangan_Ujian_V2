@@ -1,0 +1,69 @@
+# Dataset folders (too large for git)
+frames/
+frames_balanced/
+Deteksi_Kecurangan_Ujian_V2/Dataset Cheating/
+
+# Model checkpoints and training artifacts
+checkpoints/
+*.h5
+*.pt
+*.pth
+*.ckpt
+*.tflite
+
+# Large zip files
+*.zip
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+*.tmp
+
+# PDF files (typically documentation, can include if needed)
+*.pdf
+
+# Logs and temporary files
+*.log
+*.out
+*.err
